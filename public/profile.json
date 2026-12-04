@@ -1,0 +1,23 @@
+{
+  "name": "Devanshu Koli",
+  "role": "Backend engineer",
+  "headline": "backend engineer, ai systems, writer",
+  "summary": "Most of my work is Node.js and TypeScript with Postgres, Redis and MongoDB.",
+  "email": "kolidevanshu02@gmail.com",
+  "sameAs": [
+    "https://github.com/devanshukoli",
+    "https://linkedin.com/in/devanshukoli",
+    "https://x.com/devanshukoli"
+  ],
+  "pages": [
+    { "path": "/", "title": "Home", "markdown": "/index.md" },
+    { "path": "/blog", "title": "Writing", "markdown": "/blog.md" },
+    { "path": "/contact", "title": "Contact", "markdown": "/contact.md" }
+  ],
+  "links": [
+    { "name": "GitHub", "url": "https://github.com/devanshukoli" },
+    { "name": "LinkedIn", "url": "https://linkedin.com/in/devanshukoli" },
+    { "name": "X", "url": "https://x.com/devanshukoli" },
+    { "name": "Email", "url": "mailto:kolidevanshu02@gmail.com" }
+  ]
+}

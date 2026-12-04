@@ -31,6 +31,8 @@ Do not invent facts. Unknown copy stays `TODO(devanshu): ...`. Numbers, employer
 - Posts live in `src/content/blog` and are parsed at build time.
 - Tokens live in `src/styles/tokens.css`.
 - Contact parse lives in `src/lib/contact.ts`. The HTTP handler is `api/contact.ts`.
+- Canonical person facts for crawlers live in `src/data/identity.json`. Keep `public/profile.json` in sync.
+- Agent crawl files live in `public/` (`llms.txt`, page markdown, `robots.txt`, `profile.json`). `GET /api/profile` returns the same JSON.
 - The Vue SPA is on tag `legacy-v1` and branch `legacy`. Do not restore it on `main`.
 
 ## Rules
