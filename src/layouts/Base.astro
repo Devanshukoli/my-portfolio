@@ -1,11 +1,21 @@
 ---
 import "../styles/tokens.css";
+import identity from "../data/identity.json";
 
 interface Props {
   title: string;
 }
 
 const { title } = Astro.props;
+const personLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: identity.name,
+  jobTitle: identity.role,
+  email: `mailto:${identity.email}`,
+  description: identity.summary,
+  sameAs: identity.sameAs,
+};
 ---
 
 <!doctype html>
@@ -15,6 +25,10 @@ const { title } = Astro.props;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
     <title>{title}</title>
+    <meta name="description" content={identity.summary} />
+    <link rel="describedby" href="/llms.txt" />
+    <link rel="alternate" type="text/markdown" href="/index.md" />
+    <script type="application/ld+json" set:html={JSON.stringify(personLd)} />
     <script is:inline>
       (function () {
         try {
@@ -33,6 +47,21 @@ const { title } = Astro.props;
     </script>
   </head>
   <body>
+    <noscript>
+      <p>{identity.name}</p>
+      <p>{identity.role}</p>
+      <p>{identity.summary}</p>
+      <p>
+        <a href={`mailto:${identity.email}`}>{identity.email}</a>
+      </p>
+      <ul>
+        <li><a href="/index.md">Home (markdown)</a></li>
+        <li><a href="/blog.md">Writing (markdown)</a></li>
+        <li><a href="/contact.md">Contact (markdown)</a></li>
+        <li><a href="/llms.txt">llms.txt</a></li>
+        <li><a href="/profile.json">profile.json</a></li>
+      </ul>
+    </noscript>
     <div class="measure">
       <header class="site-header">
         <a href="/">devanshu koli</a>

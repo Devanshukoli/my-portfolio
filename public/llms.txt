@@ -1,0 +1,25 @@
+# Devanshu Koli
+
+> Backend engineer, AI systems, writer. Most of my work is Node.js and TypeScript with Postgres, Redis and MongoDB.
+
+Email: kolidevanshu02@gmail.com.
+
+Unverified employers, metrics, and project case studies from the old Vue site are not listed here. See CONTENT_TODO.md in the git repo.
+
+## Pages
+
+- [Home](/index.md): name, role, and contact links
+- [Writing](/blog.md): published posts
+- [Contact](/contact.md): email and the contact form
+
+## Machine-readable profile
+
+- [Profile JSON](/profile.json): name, role, email, and profile URLs
+- [Profile JSON via API](/api/profile): same document from the Vercel function
+
+## Profiles
+
+- [GitHub](https://github.com/devanshukoli)
+- [LinkedIn](https://linkedin.com/in/devanshukoli)
+- [X](https://x.com/devanshukoli)
+- [Email](mailto:kolidevanshu02@gmail.com)
